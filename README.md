@@ -18,6 +18,8 @@ HTML, CSS, JSP (frontend)
 
 
 Features:
+
+
 Add and manage citizen details
 Generate unique citizen ID cards
 Store and retrieve citizen information from MySQL
